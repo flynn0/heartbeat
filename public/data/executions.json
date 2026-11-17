@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-09T10:10:21.044Z",
+  "lastUpdated": "2026-11-17T11:44:49.152Z",
   "cron": [
     {
       "id": "cron-2026-01-17",
@@ -140,6 +140,20 @@
       "actor": "system",
       "commitSha": "local-dev",
       "status": "success"
+    },
+    {
+      "id": "cron-2026-11-17",
+      "type": "cron",
+      "runId": "44076700512",
+      "runNumber": 5,
+      "scheduledTime": "2026-11-17T03:14:00.000Z",
+      "actualTime": "2026-11-17T11:44:49.152Z",
+      "delayMs": 30649152,
+      "delaySeconds": 30649,
+      "delayFormatted": "+8h 30m 49s",
+      "actor": "flynn0",
+      "commitSha": "afeda9034e6a1135303ba0bb7e844b9e2d7a81c5",
+      "status": "success"
     }
   ],
   "manual": [
@@ -220,27 +234,27 @@
     }
   ],
   "statistics": {
-    "totalRuns": 15,
-    "cronRuns": 10,
+    "totalRuns": 16,
+    "cronRuns": 11,
     "manualRuns": 5,
-    "latestCronDelaySeconds": 2005398,
-    "averageCronDelaySeconds": 201067,
+    "latestCronDelaySeconds": 30649,
+    "averageCronDelaySeconds": 185575,
     "minCronDelaySeconds": 214,
     "maxCronDelaySeconds": 2005398
   },
   "api": {
     "latestDelay": {
-      "id": "cron-2026-10-17",
+      "id": "cron-2026-11-17",
       "type": "cron",
-      "runId": "local-1794212238466",
-      "runNumber": 1,
-      "scheduledTime": "2026-10-17T03:14:00.000Z",
-      "actualTime": "2026-11-09T08:17:18.466Z",
-      "delayMs": 2005398466,
-      "delaySeconds": 2005398,
-      "delayFormatted": "+557h 3m 18s",
-      "actor": "system",
-      "commitSha": "local-dev",
+      "runId": "44076700512",
+      "runNumber": 5,
+      "scheduledTime": "2026-11-17T03:14:00.000Z",
+      "actualTime": "2026-11-17T11:44:49.152Z",
+      "delayMs": 30649152,
+      "delaySeconds": 30649,
+      "delayFormatted": "+8h 30m 49s",
+      "actor": "flynn0",
+      "commitSha": "afeda9034e6a1135303ba0bb7e844b9e2d7a81c5",
       "status": "success"
     },
     "latestManual": {

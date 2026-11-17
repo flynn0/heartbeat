@@ -138,5 +138,19 @@
     "actor": "system",
     "commitSha": "local-dev",
     "status": "success"
+  },
+  {
+    "id": "cron-2026-11-17",
+    "type": "cron",
+    "runId": "44076700512",
+    "runNumber": 5,
+    "scheduledTime": "2026-11-17T03:14:00.000Z",
+    "actualTime": "2026-11-17T11:44:49.152Z",
+    "delayMs": 30649152,
+    "delaySeconds": 30649,
+    "delayFormatted": "+8h 30m 49s",
+    "actor": "flynn0",
+    "commitSha": "afeda9034e6a1135303ba0bb7e844b9e2d7a81c5",
+    "status": "success"
   }
 ]
