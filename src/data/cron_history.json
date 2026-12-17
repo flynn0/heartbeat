@@ -152,5 +152,19 @@
     "actor": "flynn0",
     "commitSha": "afeda9034e6a1135303ba0bb7e844b9e2d7a81c5",
     "status": "success"
+  },
+  {
+    "id": "cron-2026-12-17",
+    "type": "cron",
+    "runId": "50022959726",
+    "runNumber": 6,
+    "scheduledTime": "2026-12-17T03:14:00.000Z",
+    "actualTime": "2026-12-17T09:40:48.568Z",
+    "delayMs": 23208568,
+    "delaySeconds": 23209,
+    "delayFormatted": "+6h 26m 49s",
+    "actor": "flynn0",
+    "commitSha": "f681bb46cb04dbff640a5ca0cb493557bb577896",
+    "status": "success"
   }
 ]
